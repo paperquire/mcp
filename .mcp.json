@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "paperquire": {
+      "command": "npx",
+      "args": ["-y", "@paperquire/mcp"]
+    }
+  }
+}
