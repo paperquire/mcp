@@ -1,0 +1,34 @@
+{
+  "name": "@paperquire/mcp",
+  "version": "0.3.1",
+  "description": "MCP server for PaperQuire: render AI-written Markdown into polished, branded PDFs. Launches the MCP server built into the installed PaperQuire desktop app.",
+  "mcpName": "com.paperquire/mcp",
+  "bin": {
+    "paperquire-mcp": "bin/paperquire-mcp.js"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "markdown",
+    "pdf",
+    "markdown-to-pdf",
+    "paperquire"
+  ],
+  "homepage": "https://paperquire.com/docs/mcp.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paperquire/mcp.git"
+  },
+  "bugs": {
+    "email": "paperquire@gmail.com"
+  },
+  "author": "PaperQuire <paperquire@gmail.com>",
+  "license": "MIT"
+}
